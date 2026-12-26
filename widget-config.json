@@ -1,8 +1,8 @@
 {
-  "version": 2,
+  "version": 3,
   "autoMode": true,
-  "apkVersionCode": 22,
-  "apkUrl": "https://drive.google.com/file/d/1UtSGLGbN9qr5x0t7RXApAC8cK5Huh1IX/view?usp=drivesdk",
+  "apkVersionCode": 23,
+  "apkUrl": "https://drive.google.com/file/d/15ADDMUZgnFIJBwbwm4x4UVQH5oXLfzhi/view?usp=drivesdk",
   "theme": "light",
   "colors": {
     "background": "#F2F6FF",
@@ -17,7 +17,11 @@
   },
   "opacity": 92,
   "fontScale": 100,
-  "order": ["header", "events", "memo"],
+  "order": [
+    "header",
+    "events",
+    "memo"
+  ],
   "visibility": {
     "date": true,
     "region": true,
