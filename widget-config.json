@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "theme": "light",
+  "colors": {
+    "background": "#F2F6FF",
+    "textPrimary": "#0F131C",
+    "textSecondary": "#58607A",
+    "accent": "#2F6BFF",
+    "secondCalendar": "#00A36C",
+    "airGood": "#3B82F6",
+    "airModerate": "#22C55E",
+    "airBad": "#F97316",
+    "airVeryBad": "#EF4444"
+  },
+  "opacity": 92,
+  "fontScale": 100,
+  "order": ["header", "events", "memo"],
+  "visibility": {
+    "date": true,
+    "region": true,
+    "weather": true,
+    "airQuality": true,
+    "ddayBadge": true,
+    "memoRow": true,
+    "events": true
+  },
+  "text": {
+    "dateFormat": "M월 d일 (E)",
+    "pm10Label": "미세",
+    "pm25Label": "초미세",
+    "grades": {
+      "good": "좋음",
+      "moderate": "보통",
+      "bad": "나쁨",
+      "veryBad": "매우나쁨"
+    }
+  }
+}
