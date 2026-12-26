@@ -1,8 +1,8 @@
 {
-  "version": 4,
+  "version": 5,
   "autoMode": true,
-  "apkVersionCode": 24,
-  "apkUrl": "https://drive.google.com/file/d/1imcoryb3X_-9BzQOfTV7id5pYeWMtQsz/view?usp=drivesdk",
+  "apkVersionCode": 25,
+  "apkUrl": "https://drive.google.com/file/d/1Mx9TnSuKnb_F_hutArUbUkRShjRd_7O2/view?usp=drivesdk",
   "theme": "light",
   "colors": {
     "background": "#F2F6FF",
