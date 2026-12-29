@@ -1,8 +1,8 @@
 {
-  "version": 11,
+  "version": 12,
   "autoMode": true,
-  "apkVersionCode": 31,
-  "apkUrl": "https://drive.google.com/file/d/10FaEJEAtOxyLhzu6K4hzY53kZkrRLZ_2/view?usp=drivesdk",
+  "apkVersionCode": 32,
+  "apkUrl": "https://drive.google.com/file/d/1teRBg0JLgq3t84e4wriG_ONGM9Hb3ikh/view?usp=drivesdk",
   "theme": "glass",
   "colors": {
     "background": "#00000000",
@@ -35,5 +35,14 @@
       "bad": "나쁨",
       "veryBad": "매우나쁨"
     }
+  },
+  "clock": {
+    "enabled": true,
+    "consonant": "ㅊ",
+    "color": "orange",
+    "material": "knit",
+    "handColor": "auto",
+    "handStyle": "round_bar",
+    "miniPickle": false
   }
 }
