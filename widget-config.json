@@ -1,8 +1,8 @@
 {
-  "version": 12,
+  "version": 13,
   "autoMode": true,
-  "apkVersionCode": 32,
-  "apkUrl": "https://drive.google.com/file/d/1teRBg0JLgq3t84e4wriG_ONGM9Hb3ikh/view?usp=drivesdk",
+  "apkVersionCode": 33,
+  "apkUrl": "https://drive.google.com/file/d/1imTOz7B3CDAh02QJnouC73ITfkK9r1IM/view?usp=drivesdk",
   "theme": "glass",
   "colors": {
     "background": "#00000000",
